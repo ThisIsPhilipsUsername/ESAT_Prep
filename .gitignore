@@ -1,0 +1,19 @@
+# Exclude third-party paper PDFs (download from official sources)
+papers/nsaa/*.pdf
+papers/engaa/*.pdf
+papers/tmua/*.pdf
+papers/pat/*.pdf
+papers/uploaded_docs/*.docx
+
+# Keep ESAT official guides (downloaded by us)
+!papers/esat/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.env
+scores.csv
+
+# OS
+.DS_Store
+Thumbs.db
